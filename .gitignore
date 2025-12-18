@@ -1,0 +1,18 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Node modules (extra safety)
+node_modules/
+
+# Build outputs
+dist/
+build/
